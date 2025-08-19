@@ -1,0 +1,28 @@
+OFÍCIO Nº [AUTO]/[ANO] - GAB/SETUR
+
+Brasília, [DATA_ATUAL]
+
+Senhor Presidente,
+
+Cumprimentando-o cordialmente, faço referência ao processo de Seleção [NUMERO_SELECAO], Proposta Nº [NUMERO_PROPOSTA], o qual apresenta o projeto intitulado [NOME_PROJETO], no valor de R$ [VALOR_TOTAL_PROJETO], sendo R$ [VALOR_EMENDA] proveniente de emenda parlamentar e R$ [VALOR_INEXIGIBILIDADE] de inexigibilidade. Período de vigência: [PERIODO_VIGENCIA].
+
+Em análise preliminar, foi identificada a necessidade de ajustes no seguinte sentido:
+
+Com base na análise do Plano de Trabalho nº [NUMERO_PROPOSTA], e em conformidade com a Lei Nacional nº 13.019/2014 e o Decreto Distrital nº 37.843/2016, foram identificadas as seguintes necessidades de ajuste:
+
+Manifestação do Controle:
+
+{{CONTEUDO_IA}}
+
+Desse modo, considerando que a administração pública poderá solicitar a realização de ajustes no plano de trabalho, como condição para sua aprovação, nos termos do Artigo 28, § 1º do Decreto 37.843/2016, solicitamos que seja enviado um novo plano de trabalho, com os ajustes acima elencados.
+
+Colocamo-nos à disposição para eventuais esclarecimentos.
+
+Atenciosamente,
+
+
+_________________________________________
+Secretaria de Estado de Turismo do Distrito Federal
+
+A autenticidade do documento pode ser conferida no site:
+https://parcerias.df.gov.br/consulta/arquivos_assinados/chave/8aed6a15dcf1e9099423465c5bfb6fb6

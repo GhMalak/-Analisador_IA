@@ -1,0 +1,17 @@
+# Arquivo: .gitignore
+
+# Ignora a pasta do ambiente virtual do Python.
+# Ela contém bibliotecas e é específica para cada máquina.
+/venv/
+
+# Ignora o arquivo que contém sua chave de API secreta.
+.env
+
+# Ignora as pastas de entrada e saída para não poluir o repositório
+# com arquivos de teste.
+/input_propostas/
+/output_oficios/
+
+# Ignora arquivos de cache do Python e configurações do VSCode.
+__pycache__/
+.vscode/
